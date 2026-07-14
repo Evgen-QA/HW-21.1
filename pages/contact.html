@@ -3,22 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <title>Контакти</title>
+    <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 
-<header>
+<header id="main-header">
     <h1>Контакти</h1>
-    <nav>
+    <nav id="main-nav">
         <a href="../index.html">Головна</a> |
         <a href="contact.html">Контакти</a> |
         <a href="gallery.html">Галерея</a>
     </nav>
 </header>
 
-<hr>
+<div class="container">
 
 <h2>Як зі мною зв'язатися</h2>
-<table border="1" cellpadding="5">
+<table class="contact-table">
     <tr>
         <th>Спосіб зв'язку</th>
         <th>Дані</th>
@@ -29,7 +30,7 @@
     </tr>
     <tr>
         <td>Email</td>
-        <td><a href=mailto:veronramanova@gmail.com">veronramanova@gmail.com</a></td>
+        <td><a href="mailto:veronramanova@gmail.com">veronramanova@gmail.com</a></td>
     </tr>
     <tr>
         <td>Телефон</td>
@@ -48,7 +49,7 @@
 <h2>Форма зворотного зв'язку</h2>
 <p>Якщо хочете щось запитати про Сансу, напишіть на пошту вище, або скористайтесь формою:</p>
 
-<form action="mailto:veronramanova@gmail.com" method="post">
+<form class="feedback-form" action="mailto:veronramanova@gmail.com" method="post">
     <p>
         Ім'я:<br>
         <input type="text" name="name">
@@ -62,9 +63,9 @@
     </p>
 </form>
 
-<hr>
+</div>
 
-<footer>
+<footer id="site-footer">
     <p>&copy; 2026. Сторінка створена з дозволу Санси. Всі права захищені злобним Кусь =).</p>
 </footer>
 

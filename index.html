@@ -3,25 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <title>Сторінка про Сансу</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
+<header id="main-header">
     <h1>Привіт! Це сторінка про мою кішку Сансу</h1>
-    <nav>
+    <nav id="main-nav">
         <a href="index.html">Головна</a> |
         <a href="pages/contact.html">Контакти</a> |
         <a href="pages/gallery.html">Галерея</a>
     </nav>
 </header>
 
-<hr>
+<div class="container">
 
 <h2>Фото</h2>
-<img src="photo/cat1.jpg" alt="Санса" width="300" height="225">
+<img class="main-photo" src="photo/cat1.jpg" alt="Санса" width="300" height="225">
 
 <h2>Коротка інформація</h2>
-<table border="1" cellpadding="5">
+<table class="info-table">
     <tr>
         <th>Параметр</th>
         <th>Значення</th>
@@ -49,7 +50,7 @@
 </table>
 
 <h2>Про неї</h2>
-<p>
+<p class="about-text">
    Санса живе зі мною вже півроку. Вона з'явилась у нас, коли їй було чотири місяці,
 і з того часу стала повноправним членом родини. Найбільше вона любить спати
 на теплому підвіконні та "допомагати" з домашніми справами
@@ -58,16 +59,16 @@
 <p>
     Список того, що Санса вміє робити:
 </p>
-<ul>
+<ul class="skills-list">
     <li>Відкривати двері лапою</li>
     <li>Приносити свою улюблену іграшку-мишку</li>
     <li>"Розмовляти", коли хоче їсти</li>
     <li>Спати у найнесподіваніших місцях</li>
 </ul>
 
-<hr>
+</div>
 
-<footer>
+<footer id="site-footer">
     <p>&copy; 2026. Сторінка створена з дозволу Санси. Всі права захищені злобним Кусь =)</p>
 </footer>
 
